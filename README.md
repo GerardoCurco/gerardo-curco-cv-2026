@@ -1,0 +1,1 @@
+# gerardo-curco-cv-2026
